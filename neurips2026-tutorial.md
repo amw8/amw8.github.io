@@ -48,11 +48,10 @@ Both sessions run in Colab in your browser. Bring a laptop and a Google account;
   <h3>Deploying RL on a Wastewater Treatment Plant</h3>
   <p>You lead the ML team at a wastewater treatment plant, and the board has approved exactly one RL deployment. Your agent controls aeration: air costs money, but too little air lets ammonia through, and ammonia over the limit costs you your permit. You pick one algorithm and one learning rate, commit, and watch your agent run for years of plant time against a controller that never moves. Then we look at what it would have cost to find a better configuration on a real plant, and what happens to the best agent when the plant changes.</p>
   <div class="profile-links">
-    <span class="link-pending"><a href="https://tinyurl.com/532t44u5" target="_blank" rel="noopener">colab #1</a></span>
+    <a href="https://tinyurl.com/532t44u5" target="_blank" rel="noopener">colab #1</a>
   </div>
 </div>
-<br>
-<hr>
+
 <div class="handson-card" id="hands-on-2">
   <p class="handson-label">Hands-on session 2 · 25 minutes · Esraa</p>
   <h3>Evaluation Pitfalls in Deep RL</h3>
@@ -63,7 +62,6 @@ This notebook serves as a hands-on guide to Empirical Design in Reinforcement Le
     <span class="link-pending"><a href="https://tinyurl.com/4rd6wdux" target="_blank" rel="noopener">Colab #2</a></span>
   </div>
 </div>
-<hr>
 ## Resources
 
 - Andrew Patterson, Samuel Neumann, Martha White, Adam White (2024). [Empirical Design in Reinforcement Learning](https://jmlr.org/papers/volume25/23-0183/23-0183.pdf). *Journal of Machine Learning Research*.
