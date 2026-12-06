@@ -51,7 +51,8 @@ Both sessions run in Colab in your browser. Bring a laptop and a Google account;
     <span class="link-pending"><a href="https://tinyurl.com/532t44u5" target="_blank" rel="noopener">colab #1</a></span>
   </div>
 </div>
-
+<br>
+<hr>
 <div class="handson-card" id="hands-on-2">
   <p class="handson-label">Hands-on session 2 · 25 minutes · Esraa</p>
   <h3>Evaluation Pitfalls in Deep RL</h3>
@@ -62,7 +63,7 @@ This notebook serves as a hands-on guide to Empirical Design in Reinforcement Le
     <span class="link-pending"><a href="https://tinyurl.com/4rd6wdux" target="_blank" rel="noopener">Colab #2</a></span>
   </div>
 </div>
-
+<hr>
 ## Resources
 
 - Andrew Patterson, Samuel Neumann, Martha White, Adam White (2024). [Empirical Design in Reinforcement Learning](https://jmlr.org/papers/volume25/23-0183/23-0183.pdf). *Journal of Machine Learning Research*.
