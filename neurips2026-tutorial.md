@@ -52,6 +52,7 @@ Both sessions run in Colab in your browser. Bring a laptop and a Google account;
   </div>
 </div>
 
+
 <div class="handson-card" id="hands-on-2">
   <p class="handson-label">Hands-on session 2 · 25 minutes · Esraa</p>
   <h3>Evaluation Pitfalls in Deep RL</h3>
@@ -59,7 +60,7 @@ Both sessions run in Colab in your browser. Bring a laptop and a Google account;
 This notebook serves as a hands-on guide to Empirical Design in Reinforcement Learning (Patterson, Neumann, White & White). The goal of the notebook is to show how our empirical practices shape the conclusions we draw about our algorithms. We will show that common poor empirical practices can make the same agent look better, or more reliable than it actually is in reality, and could also lead to wrong rankings of algorithms. Additionally, we illustrate the importance of running many independent trials and examining the performance distribution of the agents rather than the mean performance across runs.    
 </p>
   <div class="profile-links">
-    <span class="link-pending"><a href="https://tinyurl.com/4rd6wdux" target="_blank" rel="noopener">Colab #2</a></span>
+    <a href="https://tinyurl.com/4rd6wdux" target="_blank" rel="noopener">Colab #2</a>
   </div>
 </div>
 ## Resources
