@@ -28,14 +28,14 @@ It is no secret that reinforcement learning algorithms are hard to apply in the 
 <thead><tr><th>Time (AEDT)</th><th>Session</th><th>Presenter</th></tr></thead>
 <tbody>
 <tr><td>9:00 – 9:05</td><td><strong>Introduction and plan for the day.</strong> If you take three messages away today…</td><td>Adam</td></tr>
-<tr><td>9:05 – 9:20</td><td><strong>Demonstration.</strong> Popular algorithms perform worse than a simple baseline on a realistic industrial simulator.</td><td>Adam</td></tr>
-<tr class="row-handson"><td>9:20 – 9:40</td><td><strong>Hands-on session 1: You get one deployment.</strong> Get to the bottom of the failure. <a href="#hands-on-1">Details ↓</a></td><td>Andrew &amp; Esraa</td></tr>
+<tr><td>9:05 – 9:20</td><td><strong>RL on a Physical System.</strong> Popular algorithms perform worse than a simple baseline on a realistic industrial simulator.</td><td>Adam</td></tr>
+<tr class="row-handson"><td>9:20 – 9:40</td><td><strong>Hands-on 1: Deploying RL on a Wastewater Treatment Plant.</strong> Get to the bottom of the failure. <a href="#hands-on-1">Details ↓</a></td><td>Andrew</td></tr>
 <tr><td>9:40 – 10:05</td><td><strong>Challenges unique to the real world.</strong> What deployment demands that popular RL benchmarks do not, and why current algorithms are not designed for it.</td><td>Adam</td></tr>
 <tr class="row-break"><td>10:05 – 10:30</td><td><strong>Break</strong></td><td></td></tr>
 <tr><td>10:30 – 11:00</td><td><strong>Designing laboratory experiments aligned with real-world concerns.</strong> Empirical methodology, new benchmarks, common accidental cheating, and more.</td><td>Martha</td></tr>
-<tr><td>11:00 – 11:15</td><td><strong>Common poor empirical practices in RL.</strong> Too few seeds, untuned baselines, and confidently incorrect claims (confidence intervals, distributions) that make us think our algorithms are ready for the real world.</td><td>Andrew</td></tr>
-<tr class="row-handson"><td>11:15 – 11:40</td><td><strong>Hands-on session 2: Evaluation Pitfalls in Deep RL.</strong> How these errors mislead us about what works in deployment. <a href="#hands-on-2">Details ↓</a></td><td>Andrew &amp; Esraa</td></tr>
-<tr><td>11:40 – 11:50</td><td><strong>Wrap-up.</strong> If you take three messages away today…</td><td>Martha</td></tr>
+<tr class="row-handson"><td>11:00 – 11:20</td><td><strong>Hands-on session 2: Evaluation Pitfalls in Deep RL.</strong> How these errors mislead us about what works in deployment. <a href="#hands-on-2">Details ↓</a></td><td>Esraa</td></tr>
+<tr><td>11:20 – 11:45</td><td><strong>Common poor empirical practices in RL.</strong> Too few seeds, untuned baselines, and confidently incorrect claims (confidence intervals, distributions) that make us think our algorithms are ready for the real world.</td><td>Andrew</td></tr>
+<tr><td>11:45 – noon</td><td><strong>Wrap-up and Q&A.</strong> If you take three messages away today…</td><td>Martha</td></tr>
 </tbody>
 </table>
 
