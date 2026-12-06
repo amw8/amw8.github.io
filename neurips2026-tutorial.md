@@ -44,22 +44,22 @@ It is no secret that reinforcement learning algorithms are hard to apply in the 
 Both sessions run in Colab in your browser. Bring a laptop and a Google account; nothing needs to be installed.
 
 <div class="handson-card" id="hands-on-1">
-  <p class="handson-label">Hands-on session 1 · 20 minutes · Andrew &amp; Esraa</p>
-  <h3>You get one deployment</h3>
+  <p class="handson-label">Hands-on session 1 · 20 minutes · Andrew</p>
+  <h3>Deploying RL on a Wastewater Treatment Plant</h3>
   <p>You lead the ML team at a wastewater treatment plant, and the board has approved exactly one RL deployment. Your agent controls aeration: air costs money, but too little air lets ammonia through, and ammonia over the limit costs you your permit. You pick one algorithm and one learning rate, commit, and watch your agent run for years of plant time against a controller that never moves. Then we look at what it would have cost to find a better configuration on a real plant, and what happens to the best agent when the plant changes.</p>
   <div class="profile-links">
-    <span class="link-pending">Colab notebook · coming soon</span>
+    <span class="link-pending"><a href="https://tinyurl.com/532t44u5" target="_blank" rel="noopener">colab #1</a></span>
   </div>
 </div>
 
 <div class="handson-card" id="hands-on-2">
-  <p class="handson-label">Hands-on session 2 · 25 minutes · Andrew &amp; Esraa</p>
+  <p class="handson-label">Hands-on session 2 · 25 minutes · Esraa</p>
   <h3>Evaluation Pitfalls in Deep RL</h3>
   <p>
 This notebook serves as a hands-on guide to Empirical Design in Reinforcement Learning (Patterson, Neumann, White & White). The goal of the notebook is to show how our empirical practices shape the conclusions we draw about our algorithms. We will show that common poor empirical practices can make the same agent look better, or more reliable than it actually is in reality, and could also lead to wrong rankings of algorithms. Additionally, we illustrate the importance of running many independent trials and examining the performance distribution of the agents rather than the mean performance across runs.    
 </p>
   <div class="profile-links">
-    <span class="link-pending">Colab notebook · coming soon</span>
+    <span class="link-pending"><a href="https://tinyurl.com/4rd6wdux" target="_blank" rel="noopener">Colab #2</a></span>
   </div>
 </div>
 
